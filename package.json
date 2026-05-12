@@ -1,0 +1,43 @@
+{
+  "name": "product-matcher",
+  "version": "1.0.0",
+  "description": "Fuzzy product matching across e-commerce catalogs — title normalization, spec canonicalization, blocking, and weighted composite scoring.",
+  "license": "MIT",
+  "author": "JD Zárate",
+  "keywords": [
+    "entity-resolution",
+    "record-linkage",
+    "fuzzy-matching",
+    "deduplication",
+    "product-matching",
+    "price-comparison",
+    "nlp",
+    "typescript"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "ci": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "fuzzball": "^2.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
